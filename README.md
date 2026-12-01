@@ -66,7 +66,7 @@ This was a team project built in Choregraphe. The behaviour flow is shown above,
 
 The full run with captions and music:
 
-https://github.com/user-attachments/assets/4cac92d1-43b4-467f-b34b-648731135532
+https://github.com/user-attachments/assets/606a9ac6-352f-47b0-83df-f69c4257853d
 
 ![The project logo I designed, Pepper as a nurse](media/figures/project-logo.jpg)
 
