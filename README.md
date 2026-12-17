@@ -51,8 +51,8 @@ This was a team project built in Choregraphe. The behaviour flow is shown above,
 
 ## What's in this repo
 
-- `media/demo/` the real footage of Pepper in the lab and the simulation, GIFs to watch here.
-- `media/figures/` the Choregraphe flow, the team's hospital map and the project logo I designed.
+- `media/demo/`: the real footage of Pepper in the lab and the simulation, GIFs to watch here.
+- `media/figures/`: the Choregraphe flow, the team's hospital map and the project logo I designed.
 
 ## Demo
 
