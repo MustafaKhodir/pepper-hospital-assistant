@@ -47,7 +47,7 @@ The rooms come from the team's hospital map: a main reception and waiting room a
 
 ## Source code
 
-This was a team project built in Choregraphe. The behaviour flow is shown above, and I am happy to walk through it. Contact me at mkhodir77@gmail.com.
+This was a team project built in Choregraphe. The behaviour flow is shown above, and I am happy to walk through it. Contact me at [mkhodir77@gmail.com](mailto:mkhodir77@gmail.com).
 
 ## What's in this repo
 
