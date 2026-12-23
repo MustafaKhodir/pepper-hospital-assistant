@@ -43,7 +43,7 @@ The rooms come from the team's hospital map: a main reception and waiting room a
 - We tested Pepper with all six wards. For each one it heard the ward name, gave the right information and moved as planned.
 - The speech recognition and movement worked in every test we ran.
 - A tablet interface was planned to show the map on Pepper's chest screen. It was built late and failed to run in testing, so speech stayed the main way to talk to Pepper.
-- Testing was left close to the deadline, which made the last week tight. Testing earlier and more often is the lesson I took from it.
+- Testing was left close to the deadline, which made the last week tight. Next time I would test each block as soon as it is built.
 
 ## Source code
 
